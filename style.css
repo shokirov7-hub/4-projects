@@ -1,0 +1,56 @@
+.box {
+color: aliceblue;
+background-color: peru;
+text-align: center;
+width: 636px;
+height: 116px;
+margin: auto;
+
+
+}
+.box1 {
+width: 591px;
+height: 69px;
+padding-top: 35px;
+
+
+
+}
+.box2 {
+background-color: black;
+width: 1000px;
+height: 636px;
+margin: auto;
+margin-top: 50px;
+border: 15px solid red;
+
+}
+.box3 {
+width: 896px;
+height: 259px;
+background-color: greenyellow;
+margin: auto;
+margin-top: 40px;
+
+}
+.box4 {
+margin: 39px 40px;
+padding-top: 54px;
+
+
+
+}
+.box5 {
+width: 896px;
+height: 259px;
+background-color: greenyellow;
+margin: auto;
+margin-top: 40px;
+}
+.box6 {
+margin: 39px 40px;
+padding-top: 54px;
+
+
+
+}
